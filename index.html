@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Art Factory</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+body{padding-top:125px;}
+.fixed-header-wrapper{position:fixed;top:0;left:0;right:0;z-index:1030;background-color:#fff;}
+</style>
+</head>
+<body>
+<div class="fixed-header-wrapper">
+<div class="top-bar">
+<div class="container">
+<div class="content-info">
+<span><i class="fa-regular fa-envelope"></i> info@theartfactory.com</span>
+<span><i class="fa-solid fa-phone"></i> +91 993 536 7258, 885 810 0020</span>
+</div>
+</div>
+</div>
+<nav class="navbar navbar-expand-lg top-navbar">
+<div class="container">
+<a class="logo" href="#">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Untitled-design.png" alt="The Art Factory Logo" title="The Art Factory">
+</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="navbarContent">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link" href="#">Home</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">About</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">Team</a>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="#" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false" title="Services">Services</a>
+<ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+<li><a class="dropdown-item" href="#" title="Painting">Painting</a></li>
+<li><a class="dropdown-item" href="#">Portrait</a></li>
+<li><a class="dropdown-item" href="#">Craft Works</a></li>
+<li><a class="dropdown-item" href="#">Sculpture</a></li>
+<li><a class="dropdown-item" href="#">Mural</a></li>
+<li><a class="dropdown-item" href="#">Rangoli</a></li>
+<li><a class="dropdown-item" href="#">Restoration Works</a></li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">Portfolio</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">Blogs</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="#">Contact Us</a>
+</li>
+</ul>
+<div class="d-flex align-items-center justify-content-center ms-lg-3">
+<button class="search-btn" title="Search">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+</div>
+</div>
+</div>
+</nav>
+</div>
+<div id="artFactoryCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT24DlCiktQcHxkw5bzBxEeAVoXHy1lI6GitfnRym1x-Mbi64vu" class="d-block w-100" alt="Art Factory Slide 1">
+</div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#artFactoryCarousel" data-bs-slide="prev">
+<i class="fa-solid fa-chevron-left text-white fs-5"></i>
+<span class="visually-hidden">Previous</span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#artFactoryCarousel" data-bs-slide="next">
+<i class="fa-solid fa-chevron-right text-white fs-5"></i>
+<span class="visually-hidden">Next</span>
+</button>
+</div>
+<header class="portfolio-header">
+<div class="container">
+<div class="bg-shape-green"></div>
+<div class="bg-shape-pink"></div>
+<div class="animated-shape shape-teal-large"></div>
+<div class="animated-shape shape-orange-small"></div>
+<div class="animated-shape shape-red-dot"></div>
+<div class="animated-shape shape-pink-small"></div>
+<div class="animated-shape shape-teal-medium"></div>
+<p class="showcase-text">A Showcase Of</p>
+<h1 class="main-title">Creativity and Excellence</h1>
+<p class="intro-text">At The Art Factory, every project we undertake is a testament to our passion for art and our commitment to excellence. Over the years, we have had the privilege of working on a diverse range of projects, each one unique and meaningful in its own way.</p>
+</div>
+</header>
+<section class="portfolio-section">
+<div class="container">
+<div class="portfolio-grid">
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture3.jpg" alt="Water Colour">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Water Colour</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Portraits</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture12-1.jpg" alt="Acrylic Colour">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Acrylic Colour</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Portraits</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture24.jpg" alt="Mixed media Colour Pencil">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Mixed media Colour Pencil</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Portraits</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture31-1.jpg" alt="Pencil Shading">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Pencil Shading</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Portraits</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture52.jpg" alt="Acrylic Painting">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Acrylic Painting</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Paintings</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+<div class="portfolio-item">
+<div class="image-box">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture62-2.jpg" alt="Oil Paintings">
+<div class="plus-circle"><i class="fa-solid fa-plus"></i></div>
+</div>
+<div class="text-box">
+<h3 class="project-title">Oil Paintings</h3>
+<div class="project-link-box">
+<span class="category"><span class="dash">—</span> Paintings</span>
+<span class="show-project">Show Project <span class="arrow">→</span></span>
+</div>
+</div>
+</div>
+</div>
+<div class="view-all-container">
+<button class="view-all-btn">
+<i class="fas fa-sync-alt"></i> View All
+</button>
+</div>
+</div>
+<button class="scroll-top-btn" id="scrollTopBtn">
+<i class="fas fa-chevron-up"></i>
+</button>
+</section>
+<section class="about-section">
+<div class="container">
+<div class="row align-items-center gy-5">
+<div class="col-lg-6">
+<div class="art-wrap">
+<div class="vertical-text" aria-hidden="true">
+<span class="v-base">PAINTINGS</span>
+<span class="v-fill">PAINTINGS</span>
+</div>
+<div class="frame">
+<div class="frame-inner">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture42.jpg" alt="Portrait painting of a woman in a blue hat and sunglasses" class="art-img"/>
+</div>
+</div>
+<span class="accent-chip"></span>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="about-copy">
+<p class="eyebrow"><span class="dot"></span>THE ART FACTORY</p>
+<h2 class="heading">
+About Us
+<svg class="brush-underline" viewBox="0 0 300 26" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+<path d="M4 14 C 60 6, 120 22, 180 12 S 270 4, 296 10" stroke="#7fb69e" stroke-width="6" fill="none" stroke-linecap="round"/>
+</svg>
+</h2>
+<p class="body-text">
+Welcome to The Art Factory, a sanctuary of creativity and artistic expression nestled in the heart of Kanpur. Founded by the visionary Mr. Sumit K Kuthari, a seasoned artist with over 25 years of experience in the art field, and co-founded by the talented Himanshu Singh, a Master&rsquo;s in Visual Arts and UGC NET qualified professional with 20 years of expertise, The Art Factory is more than just a studio&mdash;it is a celebration of art in all its forms. Our journey began with a simple yet profound belief: art has the power to transform, inspire, and connect. At The Art Factory, we are dedicated to preserving traditional art forms while embracing modern techniques, creating a harmonious blend of the old and the new. Our team of passionate artists, led by Mr. Sumit K Kuthari and Himanshu Singh, is committed to delivering excellence in every stroke, every design, and every creation.
+</p>
+<a href="#" class="btn-read-more">Read More</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="services-section py-5">
+<div class="container">
+<div class="row align-items-end mb-5">
+<div class="col-lg-8">
+<h2 class="section-title">
+Our Services and <br>
+<span class="highlight-text">
+Types of work
+<svg class="underline-svg" viewBox="0 0 200 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M5 12 C 50 2, 150 18, 195 8" stroke="#75b798" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</span>
+</h2>
+<p class="section-description mt-3">
+At The Art Factory, we take pride in offering a diverse range of artistic services that cater to every creative need. Our expertise spans across various art forms, ensuring that we can bring your vision to life, no matter how unique or intricate it may be.
+</p>
+</div>
+<div class="col-lg-4 text-lg-end mt-3 mt-lg-0">
+<a href="#" class="see-all-link">See All Services &rarr;</a>
+</div>
+</div>
+<div class="row g-4">
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="service-card">
+<div class="curls-container">
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 50 0 C 80 40, 100 120, 200 150 L 200 0 Z" fill="url(#pink-gradient)"/>
+<path d="M 0 0 C 60 20, 110 90, 200 110 L 200 0 Z" fill="url(#purple-gradient)"/>
+<defs>
+<linearGradient id="pink-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff007f"/>
+<stop offset="100%" stop-color="#d00050"/>
+</linearGradient>
+<linearGradient id="purple-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#5a004a"/>
+<stop offset="100%" stop-color="#2a0033"/>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="card-content">
+<div class="icon-box">
+<svg width="34" height="34" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 19.5 4.5 C 21.5 2.5, 24.5 2.5, 26.5 4.5 C 28.5 6.5, 28.5 9.5, 26.5 11.5 L 17 21 L 10 14 L 19.5 4.5 Z" fill="currentColor"/>
+<path opacity="0.5" d="M 10 14 L 17 21 L 12.5 25.5 C 11.5 26.5, 10 26.5, 9 25.5 L 5.5 22 C 4.5 21, 4.5 19.5, 5.5 18.5 L 10 14 Z" fill="currentColor"/>
+<path d="M 14.5 9.5 L 21.5 16.5" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
+</div>
+<h3 class="card-title">Painting</h3>
+<p class="card-text">Painting is at the heart of what we do.</p>
+<a href="#" class="btn-explore">Explore Section &rsaquo;</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="service-card">
+<div class="curls-container">
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 50 0 C 80 40, 100 120, 200 150 L 200 0 Z" fill="url(#pink-gradient2)"/>
+<path d="M 0 0 C 60 20, 110 90, 200 110 L 200 0 Z" fill="url(#purple-gradient2)"/>
+<defs>
+<linearGradient id="pink-gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff007f"/>
+<stop offset="100%" stop-color="#d00050"/>
+</linearGradient>
+<linearGradient id="purple-gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#5a004a"/>
+<stop offset="100%" stop-color="#2a0033"/>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="card-content">
+<div class="icon-box">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M10 4V20M14 4V20M4 10H20M4 14H20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M17 11L19 9L21 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+</div>
+<h3 class="card-title">Sculpture</h3>
+<p class="card-text">Sculpting is where imagination takes physical form.</p>
+<a href="#" class="btn-explore">Explore Section &rsaquo;</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="service-card">
+<div class="curls-container">
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 50 0 C 80 40, 100 120, 200 150 L 200 0 Z" fill="url(#pink-gradient3)"/>
+<path d="M 0 0 C 60 20, 110 90, 200 110 L 200 0 Z" fill="url(#purple-gradient3)"/>
+<defs>
+<linearGradient id="pink-gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff007f"/>
+<stop offset="100%" stop-color="#d00050"/>
+</linearGradient>
+<linearGradient id="purple-gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#5a004a"/>
+<stop offset="100%" stop-color="#2a0033"/>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="card-content">
+<div class="icon-box">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<rect x="3" y="4" width="18" height="11" rx="2"/>
+<path d="M7 20L10 15M17 20L14 15M12 15V20"/>
+<path d="M7 9C9 7 11 11 13 8C15 6 17 9 17 9"/>
+</svg>
+</div>
+<h3 class="card-title">Craft Works</h3>
+<p class="card-text">Our craftworks are a testament to creativity and attention to detail.</p>
+<a href="#" class="btn-explore">Explore Section &rsaquo;</a>
+</div>
+</div>
+</div>
+<div class="col-12 col-sm-6 col-lg-3">
+<div class="service-card">
+<div class="curls-container">
+<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M 50 0 C 80 40, 100 120, 200 150 L 200 0 Z" fill="url(#pink-gradient4)"/>
+<path d="M 0 0 C 60 20, 110 90, 200 110 L 200 0 Z" fill="url(#purple-gradient4)"/>
+<defs>
+<linearGradient id="pink-gradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ff007f"/>
+<stop offset="100%" stop-color="#d00050"/>
+</linearGradient>
+<linearGradient id="purple-gradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#5a004a"/>
+<stop offset="100%" stop-color="#2a0033"/>
+</linearGradient>
+</defs>
+</svg>
+</div>
+<div class="card-content">
+<div class="icon-box">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M14 2H6C4.89543 2 4 2.89543 4 4V20C4 21.1046 4.89543 22 6 22H18C19.1046 22 20 21.1046 20 20V8L14 2Z" fill="currentColor" opacity="0.2"/>
+<path d="M14 2V8H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M8 13H16M8 17H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+</svg>
+</div>
+<h3 class="card-title">Restoration Works</h3>
+<p class="card-text">Preserving art is as important as creating it.</p>
+<a href="#" class="btn-explore">Explore Section &rsaquo;</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<input type="radio" name="carousel-control" id="slide-1" checked/>
+<input type="radio" name="carousel-control" id="slide-2"/>
+<input type="radio" name="carousel-control" id="slide-3"/>
+<input type="radio" name="carousel-control" id="slide-4"/>
+<input type="radio" name="carousel-control" id="slide-5"/>
+<div class="carousel-container px-3">
+<div class="carousel-track">
+<div class="card-item">
+<div class="image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/05/sumit.jpg" alt="Mr. Sumit K Kuthari"/>
+<div class="social-expand-wrapper">
+<div class="expanded-bar">
+<a href="#" class="btn-teal"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-twitter"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="d-flex flex-column gap-1">
+<a href="#" class="btn-teal"><i class="fa-regular fa-envelope"></i></a>
+<button class="btn-teal"><i class="fa-solid fa-share-nodes"></i></button>
+</div>
+</div>
+</div>
+<div class="member-name">Mr. Sumit K Kuthari</div>
+<div class="member-role">FOUNDER - THE ART FACTORY</div>
+</div>
+<div class="card-item">
+<div class="image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/05/himanshu.jpg" alt="Mr. Himanshu Singh"/>
+<div class="social-expand-wrapper">
+<div class="expanded-bar">
+<a href="#" class="btn-teal"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-twitter"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="d-flex flex-column gap-1">
+<a href="#" class="btn-teal"><i class="fa-regular fa-envelope"></i></a>
+<button class="btn-teal"><i class="fa-solid fa-share-nodes"></i></button>
+</div>
+</div>
+</div>
+<div class="member-name">Mr. Himanshu Singh</div>
+<div class="member-role">CO-FOUNDER - THE ART FACTORY</div>
+</div>
+<div class="card-item">
+<div class="image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/05/Anil-Kumar.jpeg" alt="Mr. Anil Kumar"/>
+<div class="social-expand-wrapper">
+<div class="expanded-bar">
+<a href="#" class="btn-teal"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-twitter"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="d-flex flex-column gap-1">
+<a href="#" class="btn-teal"><i class="fa-regular fa-envelope"></i></a>
+<button class="btn-teal"><i class="fa-solid fa-share-nodes"></i></button>
+</div>
+</div>
+</div>
+<div class="member-name">Mr. Anil Kumar</div>
+<div class="member-role">WORKING PROFESSIONAL</div>
+</div>
+<div class="card-item">
+<div class="image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/05/Anushri.jpeg" alt="Ms. Anushree Mukherjee"/>
+<div class="social-expand-wrapper">
+<div class="expanded-bar">
+<a href="#" class="btn-teal"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-twitter"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="d-flex flex-column gap-1">
+<a href="#" class="btn-teal"><i class="fa-regular fa-envelope"></i></a>
+<button class="btn-teal"><i class="fa-solid fa-share-nodes"></i></button>
+</div>
+</div>
+</div>
+<div class="member-name">Ms. Anushree Mukherjee</div>
+<div class="member-role">WORKING PROFESSIONAL</div>
+</div>
+<div class="card-item">
+<div class="image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/05/Shweta-Awasthi.jpeg" alt="Mr. Rahul Sharma"/>
+<div class="social-expand-wrapper">
+<div class="expanded-bar">
+<a href="#" class="btn-teal"><i class="fa-brands fa-instagram"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-twitter"></i></a>
+<a href="#" class="btn-teal"><i class="fa-brands fa-facebook-f"></i></a>
+</div>
+<div class="d-flex flex-column gap-1">
+<a href="#" class="btn-teal"><i class="fa-regular fa-envelope"></i></a>
+<button class="btn-teal"><i class="fa-solid fa-share-nodes"></i></button>
+</div>
+</div>
+</div>
+<div class="member-name">Mr. Rahul Sharma</div>
+<div class="member-role">CREATIVE DIRECTOR</div>
+</div>
+</div>
+</div>
+<div class="carousel-dots">
+<label for="slide-1" class="dot-label"></label>
+<label for="slide-2" class="dot-label"></label>
+<label for="slide-3" class="dot-label"></label>
+<label for="slide-4" class="dot-label"></label>
+<label for="slide-5" class="dot-label"></label>
+</div>
+<a href="#" class="scroll-top-btn">
+<i class="fa-solid fa-chevron-up"></i>
+</a>
+<section class="testimonial-section">
+<div class="watermark-container position-absolute w-100 text-center user-select-none" aria-hidden="true">
+<div class="watermark-line">SOME OF OUR</div>
+<div class="watermark-line">CUSTOMER'S WORDS</div>
+</div>
+<div class="container position-relative z-1 my-4">
+<div class="text-center mb-5">
+<h2 class="section-title d-inline-flex flex-wrap justify-content-center align-items-center gap-2 m-0">
+<span class="highlight-text position-relative fw-bold">
+Customers
+<svg class="underline-svg" viewBox="0 0 160 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M3 14C35 4 125 3 157 11C110 16 45 17 8 13" stroke="#7BAE9E" stroke-width="3" stroke-linecap="round"/>
+</svg>
+</span>
+<span class="dark-title-text fw-bold">Love The Ease And Simplicity</span>
+</h2>
+</div>
+<div class="container">
+<div class="row justify-content-center">
+<div class="col-lg-10 col-xl-9">
+<div class="testimonial-card">
+<div class="avatar-indicators">
+<div class="avatar-wrapper">
+<svg class="progress-ring">
+<circle class="progress-ring__circle ring-1" stroke-width="2.5" fill="transparent" r="28" cx="30" cy="30"/>
+</svg>
+<svg class="avatar-img" viewBox="0 0 100 100" fill="none">
+<circle cx="50" cy="50" r="50" fill="#006b99"/>
+<circle cx="50" cy="38" r="16" fill="#ffffff"/>
+<path d="M 22 80 C 22 62, 34 56, 50 56 C 66 56, 78 62, 78 80 Z" fill="#ffffff"/>
+</svg>
+</div>
+<div class="avatar-wrapper">
+<svg class="progress-ring">
+<circle class="progress-ring__circle ring-2" stroke-width="2.5" fill="transparent" r="28" cx="30" cy="30"/>
+</svg>
+<svg class="avatar-img" viewBox="0 0 100 100" fill="none">
+<circle cx="50" cy="50" r="50" fill="#006b99"/>
+<circle cx="50" cy="38" r="16" fill="#ffffff"/>
+<path d="M 22 80 C 22 62, 34 56, 50 56 C 66 56, 78 62, 78 80 Z" fill="#ffffff"/>
+</svg>
+</div>
+<div class="avatar-wrapper">
+<svg class="progress-ring">
+<circle class="progress-ring__circle ring-3" stroke-width="2.5" fill="transparent" r="28" cx="30" cy="30"/>
+</svg>
+<svg class="avatar-img" viewBox="0 0 100 100" fill="none">
+<circle cx="50" cy="50" r="50" fill="#006b99"/>
+<circle cx="50" cy="38" r="16" fill="#ffffff"/>
+<path d="M 22 80 C 22 62, 34 56, 50 56 C 66 56, 78 62, 78 80 Z" fill="#ffffff"/>
+</svg>
+</div>
+<div class="avatar-wrapper">
+<svg class="progress-ring">
+<circle class="progress-ring__circle ring-4" stroke-width="2.5" fill="transparent" r="28" cx="30" cy="30"/>
+</svg>
+<svg class="avatar-img" viewBox="0 0 100 100" fill="none">
+<circle cx="50" cy="50" r="50" fill="#006b99"/>
+<circle cx="50" cy="38" r="16" fill="#ffffff"/>
+<path d="M 22 80 C 22 62, 34 56, 50 56 C 66 56, 78 62, 78 80 Z" fill="#ffffff"/>
+</svg>
+</div>
+</div>
+<div class="slides-container">
+<div class="testimonial-slide slide-1">
+<p class="testimonial-quote">Loved the fusion of tradition and creativity in their Indian folk art. A proud addition to my collection.</p>
+<h5 class="testimonial-author">Dr. Shalini K</h5>
+</div>
+<div class="testimonial-slide slide-2">
+<p class="testimonial-quote">Exceptional craftsmanship and attention to detail. The colors and textures bring immense life into our living room space.</p>
+<h5 class="testimonial-author">Rajesh V.</h5>
+</div>
+<div class="testimonial-slide slide-3">
+<p class="testimonial-quote">An incredible blending of cultural heritage with modern artistic sensibilities. Highly recommended for art enthusiasts!</p>
+<h5 class="testimonial-author">Anita Sharma</h5>
+</div>
+<div class="testimonial-slide slide-4">
+<p class="testimonial-quote">Prompt delivery, magnificent packaging, and the artwork itself surpassed all my expectations. Truly outstanding work.</p>
+<h5 class="testimonial-author">Vikramaditya M.</h5>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="art-articles-section">
+<div class="container">
+<div class="art-title-heading">
+<span class="art-title-bold">Latest</span>
+<span class="art-title-green">
+articles
+<svg class="art-title-underline" viewBox="0 0 100 20" preserveAspectRatio="none">
+<path d="M0 10 Q 50 18 100 8 Q 50 12 0 10 Z" fill="#6fa793"/>
+</svg>
+</span>
+</div>
+<div class="row g-4 justify-content-center">
+<div class="col-12 col-md-6 col-lg-4">
+<div class="art-card-container">
+<div class="art-image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture81.jpg" alt="Art Celebration" class="art-article-img">
+<span class="art-badge-category">Blogs</span>
+</div>
+<div class="art-card-body">
+<div class="art-post-date">
+<i class="far fa-clock"></i>
+<span>26 Apr, 2025</span>
+</div>
+<h3 class="art-card-heading">From Canvas to Celebration: How Art</h3>
+</div>
+<div class="art-card-footer">
+<div class="art-author-info">
+<div class="art-author-avatar"><i class="fas fa-user"></i></div>
+<span>By <span class="art-author-name">admin</span></span>
+</div>
+<div class="art-meta-stats">
+<div class="art-stat-item"><i class="far fa-comment-dots"></i> 0</div>
+<div class="art-stat-item"><i class="far fa-eye"></i> 445</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<div class="art-card-container">
+<div class="art-image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture15.jpg" alt="Portrait Art" class="art-article-img">
+<span class="art-badge-category">Blogs</span>
+</div>
+<div class="art-card-body">
+<div class="art-post-date">
+<i class="far fa-clock"></i>
+<span>26 Apr, 2025</span>
+</div>
+<h3 class="art-card-heading">The Power of Portraits: Capturing Emotion</h3>
+</div>
+<div class="art-card-footer">
+<div class="art-author-info">
+<div class="art-author-avatar"><i class="fas fa-user"></i></div>
+<span>By <span class="art-author-name">admin</span></span>
+</div>
+<div class="art-meta-stats">
+<div class="art-stat-item"><i class="far fa-comment-dots"></i> 0</div>
+<div class="art-stat-item"><i class="far fa-eye"></i> 570</div>
+</div>
+</div>
+</div>
+</div>
+<div class="col-12 col-md-6 col-lg-4">
+<div class="art-card-container">
+<div class="art-image-wrapper">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Picture65.jpg" alt="Tiger Painting" class="art-article-img">
+<span class="art-badge-category">Blogs</span>
+</div>
+<div class="art-card-body">
+<div class="art-post-date">
+<i class="far fa-clock"></i>
+<span>26 Apr, 2025</span>
+</div>
+<h3 class="art-card-heading">Reviving the Past: Why Art Restoration</h3>
+</div>
+<div class="art-card-footer">
+<div class="art-author-info">
+<div class="art-author-avatar"><i class="fas fa-user"></i></div>
+<span>By <span class="art-author-name">admin</span></span>
+</div>
+<div class="art-meta-stats">
+<div class="art-stat-item"><i class="far fa-comment-dots"></i> 0</div>
+<div class="art-stat-item"><i class="far fa-eye"></i> 667</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<footer class="art-site-footer">
+<div class="container">
+<div class="row g-4">
+<div class="col-12 col-md-6 col-lg-3">
+<div class="art-brand-logo">
+<img src="https://theartfactory.info/wp-content/uploads/2025/04/Untitled-design.png" alt="The Art Factory Logo">
+</div>
+<p class="art-footer-text">
+Add.: 76/174, Halsey rd, 2nd floor,<br>
+Old Bhandari building. Kanpur - 208001.
+</p>
+<p class="art-footer-text">
+Call Us : +91 - 9935367258 ,<br>
+8858100020
+</p>
+<div class="mt-3">
+<a href="#" class="art-social-box"><i class="fab fa-facebook-f"></i></a>
+<a href="#" class="art-social-box"><i class="fab fa-instagram"></i></a>
+</div>
+</div>
+<div class="col-6 col-md-6 col-lg-3">
+<h4 class="art-footer-heading">Quick Link</h4>
+<ul class="art-footer-links">
+<li><a href="#">- Home</a></li>
+<li><a href="#">- About</a></li>
+<li><a href="#">- Team</a></li>
+<li><a href="#">- Blogs</a></li>
+<li><a href="#">- Contact Us</a></li>
+</ul>
+</div>
+<div class="col-6 col-md-6 col-lg-3">
+<h4 class="art-footer-heading">Services</h4>
+<ul class="art-footer-links">
+<li><a href="#">- Painting</a></li>
+<li><a href="#">- Portrait</a></li>
+<li><a href="#">- Craft Works</a></li>
+<li><a href="#">- Sculpture</a></li>
+<li><a href="#">- Mural</a></li>
+</ul>
+</div>
+<div class="col-12 col-md-6 col-lg-3">
+<h4 class="art-footer-heading">Trending Post</h4>
+<div class="art-trending-item">
+<span class="art-trending-tag">- BLOGS</span>
+<a href="#" class="art-trending-title">The Power of Portraits: Capturing Emotion Through</a>
+<span class="art-trending-date">April 26, 2025</span>
+</div>
+<div class="art-trending-item">
+<span class="art-trending-tag">- BLOGS</span>
+<a href="#" class="art-trending-title">Reviving the Past: Why Art Restoration Matters</a>
+<span class="art-trending-date">April 26, 2025</span>
+</div>
+</div>
+</div>
+<div class="art-footer-divider"></div>
+<p class="art-copyright-text">
+&copy; 2025 The Art Factory. Developed by Arihant Shri Pictures
+</p>
+</div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/bootstrap.bundle.min.js"></script>
+</body>
+</html>
